@@ -8,7 +8,7 @@
 В релиз-кандидате frontend и backend разделены на два самостоятельных проекта:
 
 - `codehog-backend` — FastAPI JSON API, бизнес-сценарии, работа с данными, проверка кода и помощник;
-- `codehog-frontend` — статическое SPA на HTML, CSS и JavaScript;
+- `codehog-frontend` — статическое SPA на HTML, CSS и JavaScript ([отдельный GitHub-репозиторий](https://github.com/alenaalesina057-ctrl/codehog-frontend));
 - `SmartSchool-Docs` — аналитическая и проектная документация.
 
 Backend не рендерит HTML, не использует Jinja-шаблоны и не раздаёт frontend-статику. Поиск по `codehog-backend/app` не выявляет `Jinja2Templates`, `TemplateResponse`, `StaticFiles` или `FileResponse`. Frontend получает данные через HTTP JSON API.
