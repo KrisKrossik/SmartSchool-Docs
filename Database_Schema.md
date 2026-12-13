@@ -2,7 +2,7 @@
 
 **16 сущностей**, из них **11 представляют объекты реального мира** и 5 — служебные и связующие.
 
-> Документ **генерируется** из моделей приложения скриптом `собрать-схему.py`. Править его руками не нужно: при изменении моделей он пересобирается и не может разойтись с кодом.
+> Документ **генерируется** из моделей `codehog-backend/app/models/` скриптом `codehog-backend/docs/build_schema.py`. Чтобы обновить копию в этом репозитории, из корня комплекта выполните `python codehog-backend/docs/build_schema.py SmartSchool-Docs/Database_Schema.md`. Править состав таблиц и полей вручную не следует.
 
 ## ERD
 
@@ -413,7 +413,7 @@ erDiagram
 | `correct_count` | int | — | да | — |  |
 | `total_count` | int | — | да | — |  |
 | `determined_level` | string | — | нет | — |  |
-| `experience` | string | — | да | — |  |
+| `experience` | string | — | да | — | Опыт до курса: none — не программировал, other — другой язык, python |
 | `started_at` | datetime | — | да | — |  |
 | `finished_at` | datetime | — | нет | — |  |
 
