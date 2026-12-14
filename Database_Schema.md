@@ -2,8 +2,7 @@
 
 **16 сущностей**, из них **11 представляют объекты реального мира** и 5 — служебные и связующие.
 
-> Документ **генерируется** из моделей backend-репозитория [`impaermax/codehog`](https://github.com/impaermax/codehog) (`app/models/`) скриптом `docs/build_schema.py`. Чтобы обновить копию в этом репозитории, положите оба репозитория рядом и из общей папки выполните `python codehog/docs/build_schema.py SmartSchool-Docs/Database_Schema.md`. Править состав таблиц и полей вручную не следует; раздел «Допустимые значения» в конце файла ведётся вручную и после перегенерации его нужно вернуть.
-
+> Документ **генерируется** из моделей backend-репозитория [`impaermax/codehog`](https://github.com/impaermax/codehog) (`app/models/`) скриптом `docs/build_schema.py`. 
 ## ERD
 
 ```mermaid
