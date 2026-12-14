@@ -2,7 +2,7 @@
 
 **16 сущностей**, из них **11 представляют объекты реального мира** и 5 — служебные и связующие.
 
-> Документ **генерируется** из моделей `codehog-backend/app/models/` скриптом `codehog-backend/docs/build_schema.py`. Чтобы обновить копию в этом репозитории, из корня комплекта выполните `python codehog-backend/docs/build_schema.py SmartSchool-Docs/Database_Schema.md`. Править состав таблиц и полей вручную не следует.
+> Документ **генерируется** из моделей backend-репозитория [`impaermax/codehog`](https://github.com/impaermax/codehog) (`app/models/`) скриптом `docs/build_schema.py`. Чтобы обновить копию в этом репозитории, положите оба репозитория рядом и из общей папки выполните `python codehog/docs/build_schema.py SmartSchool-Docs/Database_Schema.md`. Править состав таблиц и полей вручную не следует; раздел «Допустимые значения» в конце файла ведётся вручную и после перегенерации его нужно вернуть.
 
 ## ERD
 
@@ -467,3 +467,16 @@ erDiagram
 | `created_at` | datetime | — | да | — |  |
 
 - **UNIQUE** (`user_id`, `milestone`) — сочетание не может повториться.
+
+## Допустимые значения
+
+Раздел ведётся вручную по перечислениям (Enum) в `app/models/`.
+
+| Поле | Значения |
+|---|---|
+| `users.level`, `courses.level`, `test_attempts.determined_level` | `beginner` — Новичок, `intermediate` — Средний, `advanced` — Продвинутый |
+| `test_attempts.experience` | `none` — не программировал, `other` — другой язык, `python` — знает основы Python |
+| `tasks.kind` | `code`, `quiz`, `predict`; `order` и `debug` зарезервированы и в 0.3.0 не генерируются |
+| `coin_transactions.reason` | `lesson`, `streak`, `wheel`, `test`, `purchase`, `bonus` |
+| `achievements.condition_type` | `test_passed`, `lessons_done`, `streak_days`, `coins_earned`, `items_owned`, `wheel_spins`, `flawless` |
+| `items.slot` | для скинов всегда `skin`; `head`, `face`, `body`, `back`, `vehicle`, `home` остались от старого каталога одежды |
